@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "title": "Getting started with Next.js",
+    "content": "Learn the basics of routing, data fetching, and rendering modes in Next.js."
+  },
+  {
+    "id": "2",
+    "title": "Static site generation (SSG)",
+    "content": "Understand how getStaticProps and getStaticPaths pre-render pages at build time."
+  },
+  {
+    "id": "3",
+    "title": "Incremental static regeneration (ISR)",
+    "content": "Refresh static pages after deployment without a full rebuild using revalidate."
+  },
+  {
+    "id": "4",
+    "title": "Server components 101",
+    "content": "Server Components can fetch data securely and stream HTML to the client."
+  },
+  {
+    "id": "5",
+    "title": "Client components and state",
+    "content": "Use Client Components when you need state, effects, or browser-only APIs."
+  }
+]
